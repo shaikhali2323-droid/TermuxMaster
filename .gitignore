@@ -1,0 +1,20 @@
+# Generated output (videos, audio, images)
+output/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Logs and cache
+logs/
+__pycache__/
+*.pyc
+
+# Old backups
+backups/
+*.before_upgrade_*
+
+# Secrets (API keys etc.) - कभी GitHub पर न जाएँ
+.env
+*.key
