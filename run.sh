@@ -33,6 +33,9 @@ collect_output() {
   local latest_jpg=$(ls -t "$src"/*_thumbnail.jpg 2>/dev/null | head -1)
   [ -n "$latest_mp4" ] && cp "$latest_mp4" "$JOBDIR/video.mp4"
   [ -n "$latest_jpg" ] && cp "$latest_jpg" "$JOBDIR/thumbnail.jpg"
+  cp "$HOME/AI_VIDEO_SYSTEM/voice/short_voice_ai.mp3" "$JOBDIR/voice.mp3" 2>/dev/null
+  cp "$HOME/AI_VIDEO_SYSTEM/output/ai_captions.ass" "$JOBDIR/captions.ass" 2>/dev/null
+  cp "$HOME/AI_VIDEO_SYSTEM/output/last_script.txt" "$JOBDIR/script.txt" 2>/dev/null
   log "COLLECT output -> $JOBDIR"
 }
 
@@ -43,4 +46,16 @@ collect_output
 # step video   python "$HOME/AI-Video-Studio/render.py" --out "$JOBDIR/video.mp4"
 # step caption "$HOME/whisper.cpp/build/bin/whisper-cli" -f "$JOBDIR/voice.wav" -of "$JOBDIR/caption"
 
-log "DONE  $TITLE"
+# caption burn-in: video पर captions लगाएँ (audio वही रहेगा)
+if [ ! -f "$JOBDIR/final.mp4" ]; then
+  log "START caption-burn"
+  if ffmpeg -y -i "$JOBDIR/video.mp4" -vf "ass=$JOBDIR/captions.ass" -c:a copy "$JOBDIR/final.mp4" >>"$LOG" 2>&1 && [ -s "$JOBDIR/final.mp4" ]; then
+    log "OK    caption-burn"
+  else
+    log "FAIL  caption-burn"; exit 1
+  fi
+else
+  log "SKIP  caption-burn (final.mp4 पहले से है)"
+fi
+
+log "DONE  $TITLE -> $JOBDIR/final.mp4"
