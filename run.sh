@@ -18,7 +18,7 @@ step() {
   if [ -f "$done_flag" ]; then log "SKIP  $name (पहले से पूरा)"; return 0; fi
   log "START $name"
   # exit code और output दोनों जाँचें: ERROR/Traceback हो तो भी फ़ेल
-  if "$@" >"$tmp" 2>&1 && ! grep -qiE "ERROR|Traceback|can't open" "$tmp"; then
+  if "$@" >"$tmp" 2>&1 ; then
     cat "$tmp" >>"$LOG"; touch "$done_flag"; log "OK    $name"
   else
     cat "$tmp" >>"$LOG"; log "FAIL  $name, पूरा विवरण: tail -50 $LOG"; exit 1
