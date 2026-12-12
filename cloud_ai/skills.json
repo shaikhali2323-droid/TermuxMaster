@@ -1,0 +1,120 @@
+{
+    "python_developer": {
+        "description": "Python code analysis and development",
+        "keywords": [
+            "python",
+            "coding",
+            "script",
+            "bug"
+        ],
+        "projects": [
+            "HindiTTS",
+            "AI_VIDEO_SYSTEM",
+            "TermuxMaster"
+        ]
+    },
+    "website_developer": {
+        "description": "Website and Flask development",
+        "keywords": [
+            "website",
+            "flask",
+            "html",
+            "css",
+            "web"
+        ],
+        "projects": [
+            "EVyapar"
+        ]
+    },
+    "video_creator": {
+        "description": "AI video creation and editing",
+        "keywords": [
+            "video",
+            "shorts",
+            "editing",
+            "cartoon"
+        ],
+        "projects": [
+            "AI_VIDEO_SYSTEM",
+            "AI-Video-Studio",
+            "CartoonReel",
+            "VideoEdit",
+            "chhate_video"
+        ]
+    },
+    "hindi_tts": {
+        "description": "Hindi text to speech and voice generation",
+        "keywords": [
+            "voice",
+            "tts",
+            "hindi",
+            "audio",
+            "speech"
+        ],
+        "projects": [
+            "HindiTTS"
+        ]
+    },
+    "error_analyzer": {
+        "description": "Analyze logs and identify errors",
+        "keywords": [
+            "error",
+            "traceback",
+            "failed",
+            "debug",
+            "fix"
+        ],
+        "projects": [
+            "all"
+        ]
+    },
+    "project_manager": {
+        "description": "Project status and task management",
+        "keywords": [
+            "project",
+            "status",
+            "manage",
+            "task"
+        ],
+        "projects": [
+            "all"
+        ]
+    },
+    "backup_manager": {
+        "description": "Backup planning and verification",
+        "keywords": [
+            "backup",
+            "restore",
+            "copy"
+        ],
+        "projects": [
+            "all"
+        ]
+    },
+    "system_monitor": {
+        "description": "Monitor processes and system resources",
+        "keywords": [
+            "system",
+            "process",
+            "storage",
+            "memory",
+            "monitor"
+        ],
+        "projects": [
+            "TermuxMaster"
+        ]
+    },
+    "video_status_checker": {
+        "description": "Check AI video files, logs, duration, resolution and process status",
+        "keywords": [
+            "video status",
+            "check video",
+            "video check",
+            "ffprobe",
+            "mp4"
+        ],
+        "projects": [
+            "TermuxMaster"
+        ]
+    }
+}

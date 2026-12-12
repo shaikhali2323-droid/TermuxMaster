@@ -18,3 +18,56 @@ backups/
 # Secrets (API keys etc.) - कभी GitHub पर न जाएँ
 .env
 *.key
+
+# Python environments and generated files
+.venv/
+venv/
+**/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local logs, generated reports and outputs
+logs/
+reports/
+output/
+temp/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Backups and temporary copies
+backups/
+**/*backup*/
+**/*.backup*
+**/*.bak*
+**/*.before_*
+*.bak
+*.tmp
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Private runtime data
+cloud_ai/memory/
+cloud_ai/tasks/
+cloud_ai/learning/
+cloud_ai/config/projects.json
+
+# Local input projects and uploaded media
+input_projects/
+
+# Historical source backups
+master.py.bak*
+master.py_backup*
+master.py.before_*
+run.sh_before_*
+videos.csv_backup*
+*.backup_testfix
